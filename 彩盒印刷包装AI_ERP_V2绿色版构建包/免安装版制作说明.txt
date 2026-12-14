@@ -1,0 +1,28 @@
+彩盒印刷包装 AI ERP V2 - Windows 绿色版构建包
+
+先说明：
+本压缩包是“绿色版构建包”，不是已经编译好的 Windows EXE 成品。
+当前运行环境不能直接生成并验证 Windows 原生 EXE。必须由 Windows 构建环境编译，
+因此提供了两条构建路线。
+
+路线一：有 Windows 10 电脑，并且允许安装一次 Python（只用于制作，不是最终使用）
+1. 解压本包。
+2. 在制作电脑安装 Python 3.10/3.11，并勾选 Add Python to PATH。
+3. 双击“打包成绿色版.bat”。
+4. 成功后得到 dist\CaiHeAI_ERP_V2\CaiHeAI_ERP_V2.exe。
+5. 将整个 dist\CaiHeAI_ERP_V2 文件夹复制到目标电脑。
+最终使用电脑不需要安装 Python。
+
+路线二：不在本机安装 Python，使用 GitHub 的 Windows 云端构建
+1. 在 GitHub 创建一个新仓库。
+2. 将本包内全部文件上传到仓库根目录（包括 .github 文件夹）。
+3. 打开仓库的 Actions 页面，运行 “Build Windows Portable ERP” 工作流。
+4. 构建成功后，在该次运行页面的 Artifacts 下载“彩盒包装AI_ERP_V2_Windows绿色版”。
+5. 解压后，将整个 CaiHeAI_ERP_V2 文件夹复制到 Windows 10 电脑，双击 EXE。
+
+绿色版使用注意：
+- 必须复制整个 CaiHeAI_ERP_V2 文件夹，不能只拿 EXE。
+- 首次运行会在程序当前工作目录创建 packaging_erp.db。
+- 请定期退出软件并备份 packaging_erp.db。
+- 这是当前 V2 智能报价原型；盒型展开和拼版为简化估算，正式报价前应核对刀模、咬口、纸纹和设备限制。
+- 该版本的“智能报价”是规则计算，不代表已经连接在线大模型AI。
